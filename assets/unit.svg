@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 470" width="670" height="470">
+<defs>
+ <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#233039" fill="none" stroke-width=".9"/></pattern>
+ <g id="bed"><path d="M0 0h100v117H0zm0 34h100m-100 8h100M9 7h35v18H9zm47 0h35v18H56z" stroke-width="1.6" stroke-linejoin="round"/></g>
+ <g id="door"><path d="M0 0h51v-3H0ZM0 0a51 51 0 0 1 51 51" stroke-width="1.2"/></g>
+ <g id="room"><path d="M0 0h208v173H0Z"/></g>
+</defs>
+<rect width="670" height="470" fill="#0c161e"/><rect width="670" height="470" fill="url(#g)"/>
+<g fill="none" stroke="#9fb6c5" stroke-width="2">
+ <path d="M52 52h566v119H377v48H155v189H52ZM618 171v237H359M359 220v118M359 392v16H155M519 220v110H413m-54-110h260" stroke-width="5"/>
+ <path d="M155 52v76m0 54v37M259 52v105m0 53v9M377 52v74M52 247h47m56 0h-5M52 326h103m117 82v-57m0-55v-77m247-49v-51m0-60v-7" stroke-width="4"/>
+ <path d="M60 60h22v60H60zM106 64h38v30h-38zM94 132h42v21H94zm342 157h45v33h-45zM176 227h69v35h-69M61 260h53v25H61z"/>
+ <g opacity=".85"><use href="#bed" x="162" y="57" transform="scale(.8 1) translate(40 0)"/><use href="#bed" x="267" y="58"/><use href="#bed" x="165" y="282"/>
+ <use href="#door" x="155" y="129"/><use href="#door" x="259" y="157"/><use href="#door" x="359" y="338"/>
+ <path d="M384 245h16v82h-16zM411 352h97v38h-97zM529 230h82v170h-82zM560 230v170M529 247h82m-82 13h82m-82 13h82m-82 13h82m-82 13h82m-82 13h82m-82 13h82m-82 13h82m-82 13h82m-82 13h82m-82 13h82"/>
+ <path d="M392 65h108v66H392zM408 74h35v18h-35zm0 32h35v18h-35zm115-32h83v29h-83zM532 130h62v23h-62z"/>
+ <path d="M169 45h88v14h-88zM282 45h68v14h-68zM59 32h553M32 52v356M26 52h13m-13 356h13M662 90h-22m13-11v22"/></g>
+</g></svg>
